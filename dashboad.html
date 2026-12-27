@@ -1,0 +1,1070 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10264b">
+<title>LoanAtlas | Discover Loans Worldwide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+
+<style>
+:root {
+  --navy: #10264b;
+  --blue: #1769d2;
+  --gold: #f4bd28;
+  --bg: #f5f7fb;
+  --text: #17243a;
+  --muted: #748096;
+  --border: #e7ebf2;
+}
+
+* {
+
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+button, input, select {
+  font: inherit;
+}
+
+header {
+  background: white;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: auto;
+  padding: 17px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 800;
+  color: var(--navy);
+  letter-spacing: -1px;
+  margin-right: auto;
+}
+
+.logo span {
+  color: #e5a900;
+}
+
+.menu-btn {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: white;
+  color: var(--navy);
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.menu-btn:hover,
+.menu-btn:focus-visible {
+  background: #eff6ff;
+  border-color: #b9ccef;
+  outline: none;
+}
+
+.side-menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 30;
+  width: 280px;
+  height: 100vh;
+  background: white;
+  box-shadow: 12px 0 35px #10264b22;
+  transform: translateX(-100%);
+  transition: transform .25s ease;
+  padding: 20px;
+}
+
+.side-menu.open {
+  transform: translateX(0);
+}
+
+.side-menu-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+}
+
+.side-menu-header .logo {
+  margin: 0;
+  font-size: 21px;
+}
+
+.close-menu-btn {
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 8px;
+  background: #f1f4f8;
+  color: var(--navy);
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.side-menu-links {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-top: 14px;
+}
+
+.side-menu-links a {
+  display: block;
+  padding: 13px 12px;
+  border-radius: 8px;
+  color: var(--text);
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.side-menu-links a:hover,
+.side-menu-links a:focus-visible {
+  background: #eff6ff;
+  color: var(--blue);
+  outline: none;
+}
+
+.menu-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 25;
+  background: #10264b66;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .25s ease, visibility .25s ease;
+}
+
+.menu-overlay.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* HERO */
+
+.hero {
+  background: linear-gradient(115deg, #10264b, #174a87);
+  color: white;
+  padding: 24px 24px 30px;
+}
+
+.hero-content {
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+}
+
+.eyebrow {
+  display: inline-block;
+  background: #ffffff17;
+  border: 1px solid #ffffff30;
+  color: #f5ce61;
+  padding: 8px 15px;
+  border-radius: 30px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-bottom: 22px;
+}
+
+.hero h1 {
+  font-size: clamp(34px, 5vw, 53px);
+  line-height: 1.12;
+  max-width: 750px;
+  margin: auto;
+  letter-spacing: -1.8px;
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.hero p {
+  color: #d3dfef;
+  margin: 17px auto 32px;
+  font-size: 16px;
+  line-height: 1.7;
+  max-width: 600px;
+}
+
+/* SEARCH */
+
+.search-box {
+  background: white;
+  padding: 6px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 780px;
+  margin: auto;
+  box-shadow: 0 12px 35px #06162e35;
+}
+
+.search-input-wrap {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+}
+
+.search-box input {
+  display: block;
+  width: 100%;
+  height: 40px;
+  border: none;
+  outline: none;
+  padding: 9px 12px;
+  background: transparent;
+  color: var(--text);
+  min-width: 0;
+}
+
+.search-hint-window {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  right: 12px;
+  height: 1.25em;
+  overflow: hidden;
+  color: #78859a;
+  font-size: 14px;
+  line-height: 1.25;
+  text-align: left;
+  pointer-events: none;
+  transform: translateY(-50%);
+}
+
+.search-hint-slider {
+  display: block;
+  animation: searchHintsSlide 4s cubic-bezier(.4, 0, .2, 1) infinite;
+}
+
+.search-hint-slider span {
+  display: block;
+  height: 1.25em;
+  overflow: hidden;
+  line-height: 1.25;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.search-input-wrap.is-active .search-hint-window {
+  visibility: hidden;
+}
+
+@keyframes searchHintsSlide {
+  0%, 20% { transform: translateY(0); }
+  25%, 45% { transform: translateY(-25%); }
+  50%, 70% { transform: translateY(-50%); }
+  75%, 95% { transform: translateY(-75%); }
+  100% { transform: translateY(0); }
+}
+
+.search-box button {
+  display: grid;
+  min-width: 52px;
+  place-items: center;
+  background: var(--blue);
+  color: white;
+  border: none;
+  border-radius: 7px;
+  padding: 0 20px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.search-box button span {
+  font-size: 23px;
+  line-height: 1;
+  transition: transform .2s ease;
+}
+
+.search-box button:hover {
+  background: #0e55b0;
+}
+
+.search-box button:hover span {
+  transform: translateX(3px);
+}
+
+.search-results {
+  max-width: 780px;
+  margin: 10px auto 0;
+  padding: 14px;
+  border: 1px solid #dce5f1;
+  border-radius: 10px;
+  background: white;
+  color: var(--text);
+  text-align: left;
+  box-shadow: 0 12px 35px #06162e35;
+}
+
+.search-results[hidden] {
+  display: none;
+}
+
+.search-results-heading {
+  margin: 0 4px 10px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.search-result-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.search-result {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--navy);
+  text-align: left;
+  text-decoration: none;
+}
+
+.search-result:hover,
+.search-result:focus-visible {
+  border-color: #b9ccef;
+  background: #eff6ff;
+  outline: none;
+}
+
+.search-result strong {
+  font-size: 13px;
+}
+
+.search-result span {
+  flex: 0 0 auto;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.search-empty {
+  margin: 4px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.hero-note {
+  margin-top: 12px;
+  color: #c6d6eb;
+  font-size: 12px;
+}
+
+/* MAIN */
+
+.container {
+  max-width: 1150px;
+  margin: auto;
+  padding: 48px 24px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 23px;
+  gap: 15px;
+}
+
+.section-heading h2 {
+  font-size: 23px;
+  color: var(--navy);
+}
+
+.section-heading p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 7px;
+}
+
+/* CATEGORIES */
+
+.categories {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 14px;
+  margin-bottom: 55px;
+}
+
+.category {
+  background: white;
+  border: 1px solid var(--border);
+  padding: 22px 10px;
+  border-radius: 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.category-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.category-link:focus-visible {
+  outline: 3px solid #8bb8f2;
+  outline-offset: 3px;
+}
+
+.category:hover,
+.category.active {
+  border-color: var(--blue);
+  background: #eff6ff;
+  transform: translateY(-3px);
+}
+
+.category .symbol {
+  width: 43px;
+  height: 43px;
+  margin: 0 auto 12px;
+  border-radius: 12px;
+  background: #eaf2ff;
+  display: grid;
+  place-items: center;
+  color: var(--blue);
+  font-family: "Material Symbols Outlined";
+  font-size: 24px;
+  font-weight: normal;
+  font-style: normal;
+  line-height: 1;
+  text-transform: none;
+  white-space: nowrap;
+  direction: ltr;
+  font-feature-settings: "liga";
+  -webkit-font-feature-settings: "liga";
+  -webkit-font-smoothing: antialiased;
+}
+
+.category h3 {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* COUNTRIES */
+
+.countries {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 55px;
+}
+
+.country {
+  background: white;
+  border: 1px solid var(--border);
+  padding: 11px 16px;
+  border-radius: 30px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.country:hover,
+.country.active {
+  border-color: var(--blue);
+  color: var(--blue);
+  background: #eff6ff;
+}
+
+/* PROVIDERS */
+
+.provider-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 17px;
+}
+
+.provider-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  padding: 22px;
+  transition: .2s;
+}
+
+.provider-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px #10264b0d;
+}
+
+.provider-top {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 17px;
+}
+
+.provider-logo {
+  width: 48px;
+  height: 48px;
+  background: #edf3fc;
+  color: var(--blue);
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  font-size: 20px;
+}
+
+.provider-top h3 {
+  font-size: 16px;
+}
+
+.provider-top small {
+  color: var(--muted);
+  display: block;
+  margin-top: 5px;
+}
+
+.provider-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 17px;
+}
+
+.provider-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+}
+
+.provider-type {
+  font-size: 11px;
+  color: #526078;
+  background: #f0f3f8;
+  padding: 7px 9px;
+  border-radius: 6px;
+}
+
+.visit {
+  background: var(--navy);
+  color: white;
+  padding: 10px 14px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.visit:hover {
+  background: var(--blue);
+}
+
+.empty {
+  background: white;
+  padding: 45px 20px;
+  border: 1px dashed #ccd5e2;
+  border-radius: 12px;
+  text-align: center;
+  color: var(--muted);
+  grid-column: 1 / -1;
+}
+
+/* DISCLAIMER */
+
+.notice {
+  margin-top: 50px;
+  background: #fff9e9;
+  border: 1px solid #f4e5bb;
+  padding: 20px;
+  border-radius: 11px;
+  display: flex;
+  gap: 14px;
+  color: #665323;
+}
+
+.notice strong {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.notice p {
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* FOOTER */
+
+footer {
+  background: #10264b;
+  color: white;
+  padding: 45px 24px 20px;
+}
+
+.footer-inner {
+  max-width: 1150px;
+  margin: auto;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+footer .logo {
+  color: white;
+}
+
+footer p {
+  color: #b6c6dc;
+  font-size: 13px;
+  margin-top: 12px;
+  line-height: 1.7;
+}
+
+.footer-links {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: #d4dfed;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.copyright {
+  border-top: 1px solid #ffffff20;
+  margin-top: 35px;
+  padding-top: 20px;
+  font-size: 12px;
+  color: #aabbd1;
+}
+
+/* MOBILE */
+
+@media(max-width: 850px) {
+  .categories {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .provider-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width: 600px) {
+  .navbar {
+    padding: 15px 18px;
+    gap: 10px;
+  }
+
+  .menu-btn {
+    display: grid;
+  }
+
+  .hero {
+    padding: 16px 18px 22px;
+  }
+
+  .search-box {
+    padding: 5px;
+    gap: 4px;
+  }
+
+  .search-box input {
+    padding: 9px 8px;
+    font-size: 14px;
+  }
+
+  .search-box button {
+    min-width: 42px;
+    padding: 0 12px;
+  }
+
+  .search-results {
+    padding: 10px;
+  }
+
+  .search-result-list {
+    grid-template-columns: 1fr;
+  }
+
+  .container {
+    padding: 38px 18px;
+  }
+
+  .categories {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .category {
+    padding: 17px 8px;
+  }
+
+  .provider-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading h2 {
+    font-size: 20px;
+  }
+
+  .footer-top {
+    flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .search-hint-slider {
+    animation: none;
+  }
+
+  .search-hint-slider span:not(:first-child) {
+    display: none;
+  }
+
+  .search-box button span {
+    transition: none;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav class="navbar">
+    <button class="menu-btn" id="menuButton" type="button"
+      aria-label="Open navigation menu" aria-controls="sideMenu" aria-expanded="false"
+      onclick="toggleMenu()">☰</button>
+
+    <div class="logo">Loan<span>Atlas</span></div>
+  </nav>
+</header>
+
+<div class="menu-overlay" id="menuOverlay" onclick="closeMenu()"></div>
+
+<aside class="side-menu" id="sideMenu" aria-label="Main navigation">
+  <div class="side-menu-header">
+    <div class="logo">Loan<span>Atlas</span></div>
+    <button class="close-menu-btn" type="button" aria-label="Close navigation menu" onclick="closeMenu()">×</button>
+  </div>
+  <nav class="side-menu-links">
+    <a href="#" onclick="closeMenu()">Home</a>
+    <a href="About.html" onclick="closeMenu()">About</a>
+    <a href="help.html" onclick="closeMenu()">Help</a>
+    <a href="support.html" onclick="closeMenu()">Support</a>
+  </nav>
+</aside>
+
+<section class="hero" id="help">
+  <div class="hero-content">
+    <form class="search-box" role="search" onsubmit="searchProviders(event)">
+      <div class="search-input-wrap" id="searchInputWrap">
+        <input
+          type="search"
+          id="searchInput"
+          placeholder=""
+          aria-label="Search loan providers and loan types"
+          aria-controls="searchResults"
+          autocomplete="off"
+        >
+        <span class="search-hint-window" aria-hidden="true">
+          <span class="search-hint-slider">
+            <span>Search a loan type or provider...</span>
+            <span>Try student, business or vehicle loans...</span>
+            <span>Search a provider like Capitec or Nedbank...</span>
+            <span>Search a loan type or provider...</span>
+          </span>
+        </span>
+      </div>
+      <button type="submit" aria-label="Search"><span aria-hidden="true">→</span></button>
+    </form>
+
+    <div class="search-results" id="searchResults" aria-live="polite" hidden>
+      <p class="search-results-heading" id="searchResultsHeading"></p>
+      <div class="search-result-list" id="searchResultList"></div>
+    </div>
+
+    <div class="hero-note">
+      No registration required. Browse freely and apply directly with providers.
+    </div>
+
+  </div>
+</section>
+
+<main class="container">
+
+  <section id="categories">
+    <div class="section-heading">
+      <div>
+        <h2>Explore loan categories</h2>
+        <p>Find providers based on the type of loan you're looking for.</p>
+      </div>
+    </div>
+
+    <div class="categories">
+      <a class="category category-link" href="Personal.html" aria-label="View South African personal loan providers">
+        <div class="symbol" aria-hidden="true">person</div>
+        <h3>Personal loans</h3>
+      </a>
+
+      <a class="category category-link" href="business.html" aria-label="View South African business loan providers">
+        <div class="symbol" aria-hidden="true">work</div>
+        <h3>Business loans</h3>
+      </a>
+
+      <a class="category category-link" href="student.html" aria-label="View South African student funding providers">
+        <div class="symbol" aria-hidden="true">school</div>
+        <h3>Student loans</h3>
+      </a>
+
+      <a class="category category-link" href="Home.html" aria-label="View South African home loan providers">
+        <div class="symbol" aria-hidden="true">home</div>
+        <h3>Home loans</h3>
+      </a>
+
+      <a class="category category-link" href="Vehicle.html" aria-label="View South African vehicle finance providers">
+        <div class="symbol" aria-hidden="true">directions_car</div>
+        <h3>Vehicle loans</h3>
+      </a>
+
+      <a class="category category-link" href="short.html" aria-label="View South African short-term loan providers">
+        <div class="symbol" aria-hidden="true">schedule</div>
+        <h3>Short-term loans</h3>
+      </a>
+    </div>
+  </section>
+
+  <section class="notice" id="about">
+    <div style="font-size:23px">ⓘ</div>
+    <div>
+      <strong>Important information</strong>
+      <p>
+        LoanAtlas is an independent loan discovery directory.
+        We do not provide loans, approve applications or guarantee
+        loan acceptance. All applications are handled directly by
+        the respective providers. Always check the provider's
+        legitimacy, terms, fees and eligibility requirements.
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+
+    <div class="footer-top">
+      <div>
+        <div class="logo">Loan<span>Atlas</span></div>
+        <p>Discover loan providers worldwide.<br>
+        One destination for global loan discovery.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="terms.html">Terms and Conditions</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="mailto:contact@loanatlas.com">Contact</a>
+      </div>
+    </div>
+
+    <div class="copyright">
+      © 2026 LoanAtlas. All rights reserved.
+    </div>
+
+  </div>
+</footer>
+
+<script>
+const loanDirectories = [
+  {
+    name: "Personal loans",
+    href: "Personal.html",
+    keywords: "personal consumer unsecured borrowing credit cash loan",
+    providers: ["Absa", "African Bank", "Bayport", "Boodle", "Capfin", "Capitec", "DirectAxis", "FNB", "Fasta", "FinChoice", "Finbond Mutual Bank", "Nedbank", "Old Mutual", "RCS", "Sanlam", "Standard Bank", "Unifi", "Wonga"]
+  },
+  {
+    name: "Business loans",
+    href: "business.html",
+    keywords: "business SME company entrepreneur working capital commercial finance funding",
+    providers: ["Absa Business", "Bridgement", "Business Partners", "Capitec Business", "FNB Business", "Genfin", "GoTyme for Business", "Lula", "Merchant Capital", "Nedbank Business", "Spartan", "Standard Bank Business"]
+  },
+  {
+    name: "Student loans and funding",
+    href: "student.html",
+    keywords: "student education tuition study university college commercial government NSFAS financial aid",
+    providers: ["Capitec Education Loan", "FNB Student Loan", "Fundi", "Nedbank Student Loan", "Standard Bank Student Loan", "ARO Financial Services Education Loan", "Absa Student Loan", "NSFAS"]
+  },
+  {
+    name: "Home loans",
+    href: "Home.html",
+    keywords: "home mortgage housing property bond buying building refinancing real estate",
+    providers: ["Absa Home Loans", "Capitec Home Loans", "Discovery Bank Home Loans", "FNB Home Loans", "Investec", "Nedbank Home Loans", "SA Home Loans", "Sentinel Homes", "Standard Bank Home Loans"]
+  },
+  {
+    name: "Bond originators",
+    href: "Home.html",
+    keywords: "home mortgage housing property bond application compare",
+    providers: ["BetterBond", "ooba Home Loans"]
+  },
+  {
+    name: "Vehicle loans",
+    href: "Vehicle.html",
+    keywords: "vehicle car auto motorcycle dealership asset finance",
+    providers: ["Absa Vehicle Finance", "Capitec Vehicle Loan", "MFC (Nedbank)", "Standard Bank Vehicle Finance", "WesBank", "BMW Financial Services", "Hyundai Finance", "Kia Finance", "Mercedes-Benz Financial Services", "Toyota Financial Services", "Volkswagen Financial Services"]
+  },
+  {
+    name: "Short-term loans",
+    href: "short.html",
+    keywords: "short term payday microloan cash quick emergency small installment",
+    providers: ["Boodle", "Capfin", "Fasta", "FinChoice MobiMoney", "Lime24", "Unifi", "Wonga"]
+  }
+];
+
+function normalizeSearchText(value) {
+  return value.toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, " ").trim();
+}
+
+const loanSearchItems = loanDirectories.flatMap((directory) => {
+  const categoryItem = {
+    name: directory.name,
+    type: "Loan category",
+    href: directory.href,
+    searchText: normalizeSearchText(`${directory.name} ${directory.keywords} loans provider`)
+  };
+  const providerItems = directory.providers.map((provider) => ({
+    name: provider,
+    type: directory.name,
+    href: directory.href,
+    searchText: normalizeSearchText(`${provider} ${directory.name} ${directory.keywords} provider lender finance loan`)
+  }));
+
+  return [categoryItem, ...providerItems];
+});
+
+function toggleMenu() {
+  const sideMenu = document.getElementById("sideMenu");
+  const overlay = document.getElementById("menuOverlay");
+  const menuButton = document.getElementById("menuButton");
+  const isOpen = sideMenu.classList.toggle("open");
+
+  overlay.classList.toggle("show", isOpen);
+  menuButton.setAttribute("aria-expanded", String(isOpen));
+  document.body.style.overflow = isOpen ? "hidden" : "";
+}
+
+function closeMenu() {
+  document.getElementById("sideMenu").classList.remove("open");
+  document.getElementById("menuOverlay").classList.remove("show");
+  document.getElementById("menuButton").setAttribute("aria-expanded", "false");
+  document.body.style.overflow = "";
+}
+
+document.addEventListener("keydown", function(event) {
+  if (event.key === "Escape") closeMenu();
+});
+
+function searchProviders(event) {
+  if (event && event.type === "submit") event.preventDefault();
+
+  const input = document.getElementById("searchInput");
+  const query = normalizeSearchText(input.value);
+  const results = document.getElementById("searchResults");
+  const heading = document.getElementById("searchResultsHeading");
+  const resultList = document.getElementById("searchResultList");
+  resultList.textContent = "";
+
+  if (!query) {
+    results.hidden = true;
+    return;
+  }
+
+  const queryWords = query.split(/\s+/);
+  const matchingItems = loanSearchItems.filter((item) =>
+    queryWords.every((word) => item.searchText.includes(word))
+  );
+  const maxResults = 10;
+  const visibleItems = matchingItems.slice(0, maxResults);
+
+  heading.textContent = matchingItems.length > maxResults
+    ? `Showing the first ${maxResults} of ${matchingItems.length} matches. Refine your search for more specific results.`
+    : `${matchingItems.length} ${matchingItems.length === 1 ? "match" : "matches"} for "${input.value.trim()}".`;
+
+  if (visibleItems.length === 0) {
+    const emptyMessage = document.createElement("p");
+    emptyMessage.className = "search-empty";
+    emptyMessage.textContent = "No matching providers or loan categories. Try another provider name or loan type.";
+    resultList.appendChild(emptyMessage);
+  } else {
+    visibleItems.forEach((item) => {
+      const link = document.createElement("a");
+      const name = document.createElement("strong");
+      const type = document.createElement("span");
+
+      link.className = "search-result";
+      link.href = item.href;
+      name.textContent = item.name;
+      type.textContent = item.type;
+      link.append(name, type);
+      resultList.appendChild(link);
+    });
+  }
+
+  results.hidden = false;
+}
+
+const searchInput = document.getElementById("searchInput");
+const searchInputWrap = document.getElementById("searchInputWrap");
+
+function updateSearchHintVisibility() {
+  searchInputWrap.classList.toggle(
+    "is-active",
+    Boolean(searchInput.value) || document.activeElement === searchInput
+  );
+}
+
+searchInput.addEventListener("input", (event) => {
+  searchProviders(event);
+  updateSearchHintVisibility();
+});
+searchInput.addEventListener("focus", updateSearchHintVisibility);
+searchInput.addEventListener("blur", updateSearchHintVisibility);
+</script>
+
+</body>
+</html>

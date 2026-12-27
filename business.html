@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10264b">
+  <title>South African Business Funding | LoanAtlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #10264b;
+      --blue: #1769d2;
+      --bg: #f5f7fb;
+      --text: #17243a;
+      --muted: #748096;
+      --border: #e7ebf2;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      border-bottom: 1px solid var(--border);
+      background: white;
+    }
+
+    .navbar {
+      max-width: 1150px;
+      margin: auto;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .logo {
+      color: var(--navy);
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -1px;
+      text-decoration: none;
+    }
+
+    .logo span {
+      color: #e5a900;
+    }
+
+    .back-link {
+      color: var(--blue);
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 1150px;
+      margin: auto;
+      padding: 44px 24px 60px;
+    }
+
+    .intro {
+      margin-bottom: 28px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 13px;
+      padding: 7px 12px;
+      border: 1px solid #d9e7fa;
+      border-radius: 30px;
+      background: #eaf2ff;
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .5px;
+    }
+
+    h1 {
+      color: var(--navy);
+      font-size: clamp(30px, 4vw, 42px);
+      letter-spacing: -1px;
+    }
+
+    .intro p {
+      max-width: 760px;
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.65;
+    }
+
+    .provider-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .provider-card {
+      min-height: 180px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 20px;
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      background: white;
+      box-shadow: 0 5px 16px #10264b08;
+    }
+
+    .provider-card h2 {
+      color: var(--navy);
+      font-size: 18px;
+    }
+
+    .provider-card p {
+      margin-top: 9px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.55;
+    }
+
+    .provider-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      margin-top: auto;
+      padding-top: 17px;
+      color: var(--blue);
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .provider-link:hover {
+      text-decoration: underline;
+    }
+
+    .provider-link .material-symbols-outlined {
+      font-size: 17px;
+    }
+
+    .disclaimer {
+      margin-top: 25px;
+      padding: 17px 19px;
+      border: 1px solid #f4e5bb;
+      border-radius: 10px;
+      background: #fff9e9;
+      color: #665323;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 850px) {
+      .provider-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 560px) {
+      .navbar {
+        padding: 14px 18px;
+      }
+
+      main {
+        padding: 32px 18px 42px;
+      }
+
+      .provider-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .provider-card {
+        min-height: 160px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar" aria-label="Page navigation">
+      <a class="logo" href="dashboad.html">Loan<span>Atlas</span></a>
+      <a class="back-link" href="dashboad.html">← Back to dashboard</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div class="eyebrow">SOUTH AFRICA</div>
+      <h1>Business loan and funding providers</h1>
+      <p>Compare South African banks and specialist funders offering business credit, loans, working-capital facilities or cash advances. Visit each provider's official site to confirm which products suit your business.</p>
+    </section>
+
+    <section class="provider-grid" aria-label="South African business funding providers">
+      <article class="provider-card">
+        <h2>Absa Business</h2>
+        <p>Business banking and finance solutions for South African businesses.</p>
+        <a class="provider-link" href="https://www.absa.co.za/business/" target="_blank" rel="noopener noreferrer">Official website <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+      </article>
+
+      <article class="provider-card">
+        <h2>Bridgement</h2>
+        <p>Business credit facilities and working-capital funding.</p>
+        <a class="provider-link" href="https://www.bridgement.com/za/" target="_blank" rel="noopener noreferrer">Official website <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+      </article>
+
+      <article class="provider-card">
+        <h2>Business Partners</h2>
+        <p>Structured SME finance for viable, established businesses.</p>
+        <a class="provider-link" href="https://www.businesspartners.co.za/services-business-finance/" target="_blank" rel="noopener noreferrer">Business finance <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+      </article>
+
+      <article class="provider-card">
+        <h2>Capitec Business</h2>
+        <p>Business credit options including overdrafts and asset finance.</p>
+        <a class="provider-link" href="https://www.capitecbank.co.za/business/credit/" target="_blank" rel="noopener noreferrer">Business credit <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+      </article>
+
+      <article class="provider-card">
+        <h2>FNB Business</h2>
+        <p>Explore business lending and finance options through FNB.</p>
+        <a class="provider-link" href="https://www.fnb.co.za/business/" target="_blank" rel="noopener noreferrer">Official website <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+      </article>
+
+      <article class="provider-card">
+        <h2>Genfin</h2>
+        <p>Short-term business loans and bridge funding for South African SMEs.</p>
+        <a class="provider-link" href="https://genfin.co.za/" target="_blank" rel="noopener noreferrer">Official website <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+      </article>
+
+      <article class="provider-card">
+        <h2>GoTyme for Business</h2>
+        <p>Business Advance funding with online qualification and application.</p>
+        <a class="provider-link" href="https://gotyme.co.za/business" target="_blank" rel="noopener noreferrer">Business funding <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+      </article>
+
+      <article class="provider-card">
+        <h2>Lula</h2>
+        <p>Cash-flow facilities, fixed-term and secured funding for SMEs.</p>
+        <a class="provider-link" href="https://www.lula.co.za/" target="_blank" rel="noopener noreferrer">Official website <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+      </article>
+
+      <article class="provider-card">
+        <h2>Merchant Capital</h2>
+        <p>Merchant cash advances and business growth funding.</p>
+        <a class="provider-link" href="https://www.merchantcapital.co.za/" target="_blank" rel="noopener noreferrer">Official website <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+      </article>
+
+      <article class="provider-card">
+        <h2>Nedbank Business</h2>
+        <p>Business banking, finance and credit solutions for SMEs.</p>
+        <a class="provider-link" href="https://business.nedbank.co.za/small-business.html" target="_blank" rel="noopener noreferrer">Small business services <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+      </article>
+
+      <article class="provider-card">
+        <h2>Spartan</h2>
+        <p>Structured working-capital, growth and asset finance for established businesses.</p>
+        <a class="provider-link" href="https://www.spartan.co.za/" target="_blank" rel="noopener noreferrer">Official website <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+      </article>
+
+      <article class="provider-card">
+        <h2>Standard Bank Business</h2>
+        <p>Business and commercial banking with lending and funding options.</p>
+        <a class="provider-link" href="https://www.standardbank.co.za/southafrica/business" target="_blank" rel="noopener noreferrer">Official website <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+      </article>
+    </section>
+
+    <aside class="disclaimer">
+      This is a best-effort directory, not a complete list or a recommendation. Funding types, availability, eligibility and terms vary and can change. Confirm the latest details and the provider's registration directly before applying. LoanAtlas does not provide or approve business funding.
+    </aside>
+  </main>
+</body>
+</html>

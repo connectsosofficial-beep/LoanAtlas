@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10264b">
+  <title>South African Short-Term Loans | LoanAtlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #10264b;
+      --blue: #1769d2;
+      --bg: #f5f7fb;
+      --text: #17243a;
+      --muted: #748096;
+      --border: #e7ebf2;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      border-bottom: 1px solid var(--border);
+      background: white;
+    }
+
+    .navbar {
+      max-width: 1150px;
+      margin: auto;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .logo {
+      color: var(--navy);
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -1px;
+      text-decoration: none;
+    }
+
+    .logo span {
+      color: #e5a900;
+    }
+
+    .back-link {
+      color: var(--blue);
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .back-link:hover,
+    .provider-link:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 1150px;
+      margin: auto;
+      padding: 44px 24px 60px;
+    }
+
+    .intro {
+      margin-bottom: 30px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 13px;
+      padding: 7px 12px;
+      border: 1px solid #d9e7fa;
+      border-radius: 30px;
+      background: #eaf2ff;
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .5px;
+    }
+
+    h1 {
+      color: var(--navy);
+      font-size: clamp(30px, 4vw, 42px);
+      letter-spacing: -1px;
+    }
+
+    .intro p {
+      max-width: 760px;
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.65;
+    }
+
+    .provider-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .provider-card {
+      min-height: 175px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 20px;
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      background: white;
+      box-shadow: 0 5px 16px #10264b08;
+    }
+
+    .provider-card h2 {
+      color: var(--navy);
+      font-size: 18px;
+    }
+
+    .provider-card p {
+      margin-top: 9px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.55;
+    }
+
+    .provider-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      margin-top: auto;
+      padding-top: 17px;
+      color: var(--blue);
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .provider-link .material-symbols-outlined {
+      font-size: 17px;
+    }
+
+    .disclaimer {
+      margin-top: 25px;
+      padding: 17px 19px;
+      border: 1px solid #f4e5bb;
+      border-radius: 10px;
+      background: #fff9e9;
+      color: #665323;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 850px) {
+      .provider-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 560px) {
+      .navbar {
+        padding: 14px 18px;
+      }
+
+      main {
+        padding: 32px 18px 42px;
+      }
+
+      .provider-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar" aria-label="Page navigation">
+      <a class="logo" href="dashboad.html">Loan<span>Atlas</span></a>
+      <a class="back-link" href="dashboad.html">← Back to dashboard</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div class="eyebrow">SOUTH AFRICA</div>
+      <h1>Short-term loan providers</h1>
+      <p>Explore South African providers of short-term cash loans, microloans and smaller instalment credit. Check each provider's current repayment period, total cost and eligibility requirements before applying.</p>
+    </section>
+
+    <section class="provider-grid" aria-label="South African short-term loan providers">
+      <article class="provider-card">
+        <h2>Boodle</h2>
+        <p>Online cash loans with flexible repayment terms of up to six months.</p>
+        <a class="provider-link" href="https://www.boodle.co.za/" target="_blank" rel="noopener noreferrer">Official website <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+      </article>
+
+      <article class="provider-card">
+        <h2>Capfin</h2>
+        <p>Personal cash loans with online application information; check the available repayment terms directly.</p>
+        <a class="provider-link" href="https://www.capfin.co.za/" target="_blank" rel="noopener noreferrer">Official website <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+      </article>
+
+      <article class="provider-card">
+        <h2>Fasta</h2>
+        <p>Online cash-loan applications with an instant decision process.</p>
+        <a class="provider-link" href="https://www.fasta.co.za/" target="_blank" rel="noopener noreferrer">Official website <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+      </article>
+
+      <article class="provider-card">
+        <h2>FinChoice MobiMoney</h2>
+        <p>A flexible credit facility with withdrawals and repayment periods of one, two or three months.</p>
+        <a class="provider-link" href="https://www.finchoice.mobi/Home/Product" target="_blank" rel="noopener noreferrer">Official product details <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+      </article>
+
+      <article class="provider-card">
+        <h2>Lime24</h2>
+        <p>Online short-term microloan applications for South African customers.</p>
+        <a class="provider-link" href="https://www.lime24.co.za/" target="_blank" rel="noopener noreferrer">Official website <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+      </article>
+
+      <article class="provider-card">
+        <h2>Unifi</h2>
+        <p>Online microloans with repayment terms starting at three months.</p>
+        <a class="provider-link" href="https://unifi.credit/za/" target="_blank" rel="noopener noreferrer">Official website <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+      </article>
+
+      <article class="provider-card">
+        <h2>Wonga</h2>
+        <p>Short-term online cash loans with current product information on its South African site.</p>
+        <a class="provider-link" href="https://www.wonga.co.za/" target="_blank" rel="noopener noreferrer">Official website <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+      </article>
+    </section>
+
+    <aside class="disclaimer">
+      This is a best-effort directory, not a complete list or a recommendation. Product availability and repayment terms can change, and some providers offer instalment loans rather than payday loans. Confirm the total repayment amount, fees, interest rate, affordability and credit-provider registration directly with the lender. LoanAtlas does not provide or approve loans.
+    </aside>
+  </main>
+</body>
+</html>

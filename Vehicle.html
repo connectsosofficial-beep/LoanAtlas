@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10264b">
+  <title>South African Vehicle Finance | LoanAtlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #10264b;
+      --blue: #1769d2;
+      --bg: #f5f7fb;
+      --text: #17243a;
+      --muted: #748096;
+      --border: #e7ebf2;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      border-bottom: 1px solid var(--border);
+      background: white;
+    }
+
+    .navbar {
+      max-width: 1150px;
+      margin: auto;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .logo {
+      color: var(--navy);
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -1px;
+      text-decoration: none;
+    }
+
+    .logo span {
+      color: #e5a900;
+    }
+
+    .back-link {
+      color: var(--blue);
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 1150px;
+      margin: auto;
+      padding: 44px 24px 60px;
+    }
+
+    .intro {
+      margin-bottom: 32px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 13px;
+      padding: 7px 12px;
+      border: 1px solid #d9e7fa;
+      border-radius: 30px;
+      background: #eaf2ff;
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .5px;
+    }
+
+    h1 {
+      color: var(--navy);
+      font-size: clamp(30px, 4vw, 42px);
+      letter-spacing: -1px;
+    }
+
+    .intro p {
+      max-width: 760px;
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.65;
+    }
+
+    .provider-section {
+      margin-top: 34px;
+    }
+
+    .directory-tabs {
+      display: flex;
+      gap: 28px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .directory-tab {
+      margin-bottom: -1px;
+      padding: 12px 2px;
+      border: 0;
+      border-bottom: 3px solid transparent;
+      background: transparent;
+      color: var(--muted);
+      cursor: pointer;
+      font: inherit;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .directory-tab[aria-selected="true"] {
+      border-bottom-color: var(--blue);
+      color: var(--navy);
+    }
+
+    .directory-tab:focus-visible {
+      outline: 2px solid var(--blue);
+      outline-offset: 3px;
+    }
+
+    .section-heading {
+      margin-bottom: 16px;
+    }
+
+    .section-heading h2 {
+      color: var(--navy);
+      font-size: 23px;
+    }
+
+    .section-heading p {
+      margin-top: 7px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.55;
+    }
+
+    .provider-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .provider-card {
+      min-height: 172px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 20px;
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      background: white;
+      box-shadow: 0 5px 16px #10264b08;
+    }
+
+    .provider-card h3 {
+      color: var(--navy);
+      font-size: 18px;
+    }
+
+    .provider-card p {
+      margin-top: 9px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.55;
+    }
+
+    .provider-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      margin-top: auto;
+      padding-top: 17px;
+      color: var(--blue);
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .provider-link:hover {
+      text-decoration: underline;
+    }
+
+    .provider-link .material-symbols-outlined {
+      font-size: 17px;
+    }
+
+    .disclaimer {
+      margin-top: 25px;
+      padding: 17px 19px;
+      border: 1px solid #f4e5bb;
+      border-radius: 10px;
+      background: #fff9e9;
+      color: #665323;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 850px) {
+      .provider-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 560px) {
+      .navbar {
+        padding: 14px 18px;
+      }
+
+      main {
+        padding: 32px 18px 42px;
+      }
+
+      .provider-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .provider-card {
+        min-height: 155px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar" aria-label="Page navigation">
+      <a class="logo" href="dashboad.html">Loan<span>Atlas</span></a>
+      <a class="back-link" href="dashboad.html">← Back to dashboard</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div class="eyebrow">SOUTH AFRICA</div>
+      <h1>Vehicle loan and finance providers</h1>
+      <p>Compare vehicle-loan lenders and manufacturer finance providers in South Africa. Check the latest eligibility requirements, interest rates, fees and repayment terms directly with each provider.</p>
+    </section>
+
+    <div class="directory-tabs" role="tablist" aria-label="Vehicle finance provider type">
+      <button class="directory-tab" id="vehicle-lenders-tab" type="button" role="tab" aria-selected="true" aria-controls="vehicle-lenders-panel" tabindex="0">Vehicle lenders</button>
+      <button class="directory-tab" id="manufacturer-tab" type="button" role="tab" aria-selected="false" aria-controls="manufacturer-panel" tabindex="-1">Manufacturer finance</button>
+    </div>
+
+    <div class="directory-panel" id="vehicle-lenders-panel" role="tabpanel" aria-labelledby="vehicle-lenders-tab" tabindex="0">
+    <section class="provider-section" aria-labelledby="lenders-heading">
+      <div class="section-heading">
+        <h2 id="lenders-heading">Banks and vehicle finance providers</h2>
+      </div>
+
+      <div class="provider-grid">
+        <article class="provider-card">
+          <h3>Absa Vehicle Finance</h3>
+          <p>Vehicle financing options, affordability tools and online application information.</p>
+          <a class="provider-link" href="https://www.absa.co.za/personal/loans/for-a-car/explore-solutions/" target="_blank" rel="noopener noreferrer">Official finance page <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+        </article>
+
+        <article class="provider-card">
+          <h3>Capitec Vehicle Loan</h3>
+          <p>Unsecured credit to buy a car, settle existing vehicle finance or cover vehicle repairs.</p>
+          <a class="provider-link" href="https://www.capitecbank.co.za/personal/credit/vehicle-loan/" target="_blank" rel="noopener noreferrer">Official loan page <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+        </article>
+
+        <article class="provider-card">
+          <h3>MFC (Nedbank)</h3>
+          <p>Vehicle and asset finance for dealership or private vehicle purchases.</p>
+          <a class="provider-link" href="https://www.mfc.co.za/home.html" target="_blank" rel="noopener noreferrer">Official finance page <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+        </article>
+
+        <article class="provider-card">
+          <h3>Standard Bank Vehicle Finance</h3>
+          <p>Apply for car, motorcycle or boat financing and use online affordability tools.</p>
+          <a class="provider-link" href="https://www.standardbank.co.za/southafrica/personal/products-and-services/borrow-for-your-needs/vehicle-financing/see-financing-options" target="_blank" rel="noopener noreferrer">Official finance page <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+        </article>
+
+        <article class="provider-card">
+          <h3>WesBank</h3>
+          <p>Vehicle finance for new and used cars, with online calculators and applications.</p>
+          <a class="provider-link" href="https://wesbank.co.za/home/buying-a-car" target="_blank" rel="noopener noreferrer">Official finance page <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+        </article>
+      </div>
+    </section>
+    </div>
+
+    <div class="directory-panel" id="manufacturer-panel" role="tabpanel" aria-labelledby="manufacturer-tab" tabindex="0" hidden>
+    <section class="provider-section" aria-labelledby="manufacturer-heading">
+      <div class="section-heading">
+        <h2 id="manufacturer-heading">Manufacturer finance</h2>
+        <p>Finance may be available only for vehicles sold through each brand's participating dealer network.</p>
+      </div>
+
+      <div class="provider-grid">
+        <article class="provider-card">
+          <h3>BMW Financial Services</h3>
+          <p>BMW vehicle finance, leasing and insurance options.</p>
+          <a class="provider-link" href="https://www.bmw.co.za/en/bmw-financial-services.html" target="_blank" rel="noopener noreferrer">Official finance page <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+        </article>
+
+        <article class="provider-card">
+          <h3>Hyundai Finance</h3>
+          <p>Apply for vehicle finance through Hyundai South Africa.</p>
+          <a class="provider-link" href="https://www.hyundai.co.za/apply-for-finance" target="_blank" rel="noopener noreferrer">Official finance page <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+        </article>
+
+        <article class="provider-card">
+          <h3>Kia Finance</h3>
+          <p>Explore Kia finance options and estimate vehicle repayments.</p>
+          <a class="provider-link" href="https://www.kia.co.za/finance" target="_blank" rel="noopener noreferrer">Official finance page <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+        </article>
+
+        <article class="provider-card">
+          <h3>Mercedes-Benz Financial Services</h3>
+          <p>Mercedes-Benz vehicle finance and leasing options.</p>
+          <a class="provider-link" href="https://www.mercedes-benz.co.za/passengercars/finance/financing-leasing.html" target="_blank" rel="noopener noreferrer">Official finance page <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+        </article>
+
+        <article class="provider-card">
+          <h3>Toyota Financial Services</h3>
+          <p>Finance options for Toyota vehicles, including application and payment information.</p>
+          <a class="provider-link" href="https://www.toyota.co.za/payment-options/toyota-financial-services" target="_blank" rel="noopener noreferrer">Official finance page <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+        </article>
+
+        <article class="provider-card">
+          <h3>Volkswagen Financial Services</h3>
+          <p>Vehicle finance for Volkswagen Group brands through approved dealers.</p>
+          <a class="provider-link" href="https://www.vwfs.co.za/" target="_blank" rel="noopener noreferrer">Official finance page <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span></a>
+        </article>
+      </div>
+    </section>
+    </div>
+
+    <aside class="disclaimer">
+      This is a best-effort directory, not a complete list or a recommendation. Providers, participating dealers, eligibility and finance terms can change. Confirm the latest details directly with the lender or dealer before signing a finance agreement. LoanAtlas does not provide or approve vehicle finance.
+    </aside>
+  </main>
+  <script>
+    const directoryTabs = Array.from(document.querySelectorAll('[role="tab"]'));
+    const directoryPanels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
+
+    function activateDirectoryTab(tab, moveFocus) {
+      directoryTabs.forEach((item) => {
+        const selected = item === tab;
+        item.setAttribute('aria-selected', String(selected));
+        item.tabIndex = selected ? 0 : -1;
+      });
+
+      directoryPanels.forEach((panel) => {
+        panel.hidden = panel.id !== tab.getAttribute('aria-controls');
+      });
+
+      if (moveFocus) {
+        tab.focus();
+      }
+    }
+
+    directoryTabs.forEach((tab, index) => {
+      tab.addEventListener('click', () => activateDirectoryTab(tab, false));
+      tab.addEventListener('keydown', (event) => {
+        let nextIndex;
+        if (event.key === 'ArrowRight') {
+          nextIndex = (index + 1) % directoryTabs.length;
+        } else if (event.key === 'ArrowLeft') {
+          nextIndex = (index - 1 + directoryTabs.length) % directoryTabs.length;
+        } else if (event.key === 'Home') {
+          nextIndex = 0;
+        } else if (event.key === 'End') {
+          nextIndex = directoryTabs.length - 1;
+        } else {
+          return;
+        }
+
+        event.preventDefault();
+        activateDirectoryTab(directoryTabs[nextIndex], true);
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "name": "LoanAtlas",
+  "short_name": "LoanAtlas",
+  "description": "Discover loan providers, explore loan categories and connect with official providers.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#10264b",
+  "theme_color": "#10264b",
+  "icons": [
+    {
+      "src": "./file_000000001c849211874e8942050e2739.png",
+      "sizes": "1254x1254",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10264b">
+  <title>About LoanAtlas</title>
+  <style>
+    :root {
+      --navy: #10264b;
+      --blue: #1769d2;
+      --bg: #f5f7fb;
+      --text: #17243a;
+      --muted: #748096;
+      --border: #e7ebf2;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      border-bottom: 1px solid var(--border);
+      background: white;
+    }
+
+    .navbar {
+      max-width: 1000px;
+      margin: auto;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .logo {
+      color: var(--navy);
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -1px;
+      text-decoration: none;
+    }
+
+    .logo span {
+      color: #e5a900;
+    }
+
+    .back-link {
+      color: var(--blue);
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: auto;
+      padding: 44px 24px 60px;
+    }
+
+    .hero {
+      margin-bottom: 25px;
+      padding: 30px;
+      border: 1px solid #d9e7fa;
+      border-radius: 15px;
+      background: linear-gradient(135deg, #fff 0%, #eaf2ff 100%);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 13px;
+      padding: 7px 12px;
+      border: 1px solid #d9e7fa;
+      border-radius: 30px;
+      background: white;
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .5px;
+    }
+
+    h1 {
+      color: var(--navy);
+      font-size: clamp(30px, 4vw, 42px);
+      letter-spacing: -1px;
+    }
+
+    .hero h2 {
+      margin-top: 8px;
+      color: var(--blue);
+      font-size: clamp(18px, 2.5vw, 23px);
+    }
+
+    .content {
+      display: grid;
+      gap: 14px;
+    }
+
+    .content section {
+      padding: 22px 24px;
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      background: white;
+      box-shadow: 0 5px 16px #10264b08;
+    }
+
+    .content h2 {
+      margin-bottom: 11px;
+      color: var(--navy);
+      font-size: 21px;
+    }
+
+    .content h3 {
+      margin: 15px 0 5px;
+      color: var(--navy);
+      font-size: 16px;
+    }
+
+    .content p {
+      margin-top: 9px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .content ul {
+      padding-left: 22px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .content li {
+      padding-left: 3px;
+      margin-top: 7px;
+    }
+
+    .tagline {
+      color: var(--blue) !important;
+      font-weight: 700;
+    }
+
+    @media (max-width: 560px) {
+      .navbar {
+        padding: 14px 18px;
+      }
+
+      main {
+        padding: 30px 18px 42px;
+      }
+
+      .hero {
+        padding: 22px 19px;
+      }
+
+      .content section {
+        padding: 19px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar" aria-label="Page navigation">
+      <a class="logo" href="dashboad.html">Loan<span>Atlas</span></a>
+      <a class="back-link" href="dashboad.html">← Back to dashboard</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">ABOUT US</div>
+      <h1>About LoanAtlas</h1>
+      <h2>Discover Financial Opportunities Around the World</h2>
+    </section>
+
+    <div class="content">
+      <section>
+        <p>Welcome to LoanAtlas, an independent online platform created to make discovering loan providers easier, simpler and more accessible for people around the world.</p>
+        <p>Finding the right financial provider can sometimes be a difficult and time-consuming process. With numerous banks, financial institutions and lending companies operating across different countries, knowing where to begin is not always easy.</p>
+        <p>LoanAtlas was created to help simplify that experience by bringing information about loan providers together in one accessible destination. Instead of searching across multiple websites just to discover potential providers, users can explore different financial institutions, browse available loan categories and visit official provider websites directly.</p>
+        <p>Our goal is simple: to make loan-provider discovery more convenient, organised and accessible.</p>
+      </section>
+
+      <section>
+        <h2>Who We Are</h2>
+        <p>LoanAtlas is an independent financial discovery directory focused on connecting people with information about loan providers and financial institutions.</p>
+        <p>We are not a bank, credit provider, financial institution or lending company. We operate as an information platform that helps users discover organisations offering different types of financing in their respective countries.</p>
+        <p>We believe that access to information is an important part of making informed financial decisions. By organising provider information into clear categories and countries, we aim to create a convenient starting point for anyone exploring available financing options.</p>
+      </section>
+
+      <section>
+        <h2>What We Offer</h2>
+        <p>LoanAtlas brings together different loan categories to help users find providers according to their financial interests and needs.</p>
+        <p>Our platform covers a range of financing categories, including:</p>
+
+        <h3>Personal Loans</h3>
+        <p>Discover financial institutions and lenders offering personal financing for eligible individuals. Users can explore providers, review their available products and visit official websites for further information.</p>
+
+        <h3>Business Loans</h3>
+        <p>Explore organisations offering business financing, working capital and funding solutions for entrepreneurs, small businesses and established companies.</p>
+
+        <h3>Student Loans</h3>
+        <p>Find banks and financial institutions that offer education financing to eligible students. These options may include funding for tuition, accommodation, study materials and other approved education expenses.</p>
+
+        <h3>Home Loans</h3>
+        <p>Discover banks and specialist financial institutions offering home financing for people interested in purchasing, building or refinancing residential property.</p>
+
+        <h3>Vehicle Loans</h3>
+        <p>Explore vehicle finance providers offering financing options for eligible customers interested in purchasing new or used vehicles.</p>
+
+        <h3>Short-Term Loans</h3>
+        <p>Discover providers offering short-term financing products, subject to their individual eligibility requirements, repayment periods and lending conditions.</p>
+      </section>
+
+      <section>
+        <h2>A Platform With a Global Vision</h2>
+        <p>Our vision extends beyond one country.</p>
+        <p>LoanAtlas aims to make loan-provider information accessible to users across different parts of the world. Whether someone is searching for providers in South Africa, the United Kingdom, the United States, Canada, Australia, Nigeria, Kenya, India or other supported countries, our goal is to help them discover relevant financial institutions within their region.</p>
+        <p>We recognise that financial services differ from one country to another. Interest rates, lending regulations, eligibility requirements, application processes and available products are not the same everywhere.</p>
+        <p>For this reason, LoanAtlas is designed around country-specific discovery, allowing users to explore providers relevant to the location they select.</p>
+        <p>As the platform grows, we aim to expand our country coverage and continuously improve the information available to our visitors.</p>
+      </section>
+
+      <section>
+        <h2>How LoanAtlas Works</h2>
+        <p>We have designed the platform around a straightforward discovery experience.</p>
+
+        <h3>Select Your Country</h3>
+        <p>Start by choosing the country where you are looking for financial services. This helps narrow down the providers relevant to your location.</p>
+
+        <h3>Choose a Loan Category</h3>
+        <p>Select the type of financing you are interested in, whether personal, business, student, home, vehicle or short-term loans.</p>
+
+        <h3>Explore Available Providers</h3>
+        <p>Browse the financial institutions and lending companies listed under your selected country and category. Each listing is intended to help you identify potential providers.</p>
+
+        <h3>Visit the Official Provider Website</h3>
+        <p>Once you find a provider that interests you, follow the link to its official website to explore its products, requirements, interest rates and application procedures.</p>
+
+        <h3>Apply Directly With the Provider</h3>
+        <p>If you decide to proceed, you complete the application directly with the financial institution or lending company. The provider handles the entire application and approval process.</p>
+      </section>
+
+      <section>
+        <h2>Our Commitment to Transparency</h2>
+        <p>Trust and transparency are important to the purpose of LoanAtlas.</p>
+        <p>We aim to present provider information in a clear and understandable way so that visitors can make their own assessments before approaching a financial institution.</p>
+        <p>We also recognise that financial information can change. Providers may update their products, interest rates, fees, eligibility criteria and application requirements.</p>
+        <p>Although we aim to keep our directory information accurate and relevant, users should always confirm the latest information directly with the provider before making financial decisions.</p>
+        <p>Where listings are sponsored or promoted through partnerships, we aim to identify them appropriately so visitors can distinguish promotional placements from ordinary directory listings.</p>
+      </section>
+
+      <section>
+        <h2>We Do Not Provide Loans</h2>
+        <p>It is important to understand the role of LoanAtlas.</p>
+        <p>LoanAtlas does not lend money, issue credit, approve loan applications, conduct credit assessments, collect repayments or guarantee financing.</p>
+        <p>We do not act as an intermediary that processes applications on behalf of lenders. Our role is to provide a discovery platform where users can find information about financial providers and access their official websites.</p>
+        <p>All applications, agreements, financial assessments, approvals, interest rates, fees and repayments are handled directly by the respective providers.</p>
+        <p>Being listed on LoanAtlas does not mean that a provider is endorsed or that its products are suitable for every visitor.</p>
+      </section>
+
+      <section>
+        <h2>Why LoanAtlas?</h2>
+        <p>We believe discovering financial providers should not be unnecessarily complicated.</p>
+        <p>LoanAtlas is built around a few important principles:</p>
+        <ul>
+          <li>Accessibility: Making provider information easier to discover.</li>
+          <li>Convenience: Bringing different financial providers together in one place.</li>
+          <li>Organisation: Separating providers into clear loan categories and countries.</li>
+          <li>Transparency: Helping users understand that they are dealing directly with independent financial institutions.</li>
+          <li>Global Reach: Building a directory that can serve users across multiple countries.</li>
+          <li>User Choice: Giving visitors the freedom to explore providers and make their own decisions.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Looking Ahead</h2>
+        <p>LoanAtlas is built with a long-term vision of becoming a recognised destination for discovering loan providers around the world.</p>
+        <p>As we continue to grow, we aim to expand our directory, introduce more countries, improve provider information and make the discovery experience even more useful.</p>
+        <p>We want LoanAtlas to become a convenient starting point whenever someone needs to find out which financial institutions offer a particular type of loan in their country.</p>
+        <p>Our journey is centred on making information easier to discover and helping people find their way to the financial providers they are looking for.</p>
+      </section>
+
+      <section>
+        <h2>Our Mission</h2>
+        <p>To simplify global loan-provider discovery by bringing financial institutions and lending information together in one accessible platform.</p>
+      </section>
+
+      <section>
+        <h2>Our Vision</h2>
+        <p>To become a trusted global destination for discovering loan providers, connecting people with relevant financial institutions across countries and categories.</p>
+      </section>
+
+      <section>
+        <h2>LoanAtlas</h2>
+        <p class="tagline">Discover. Compare. Connect.</p>
+        <p>Your starting point for discovering loan providers around the world.</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

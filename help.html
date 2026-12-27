@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10264b">
+  <title>Help and Contact | LoanAtlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #10264b;
+      --blue: #1769d2;
+      --bg: #f5f7fb;
+      --text: #17243a;
+      --muted: #748096;
+      --border: #e7ebf2;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      border-bottom: 1px solid var(--border);
+      background: white;
+    }
+
+    .navbar {
+      max-width: 1050px;
+      margin: auto;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .logo {
+      color: var(--navy);
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -1px;
+      text-decoration: none;
+    }
+
+    .logo span {
+      color: #e5a900;
+    }
+
+    .back-link {
+      color: var(--blue);
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .back-link:hover,
+    .contact-card a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 1050px;
+      margin: auto;
+      padding: 42px 24px 60px;
+    }
+
+    .intro {
+      margin-bottom: 25px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 13px;
+      padding: 7px 12px;
+      border: 1px solid #d9e7fa;
+      border-radius: 30px;
+      background: #eaf2ff;
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .5px;
+    }
+
+    h1 {
+      color: var(--navy);
+      font-size: clamp(30px, 4vw, 42px);
+      letter-spacing: -1px;
+    }
+
+    .intro p {
+      max-width: 700px;
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.65;
+    }
+
+    .help-tabs {
+      display: flex;
+      gap: 28px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .help-tab {
+      margin-bottom: -1px;
+      padding: 12px 2px;
+      border: 0;
+      border-bottom: 3px solid transparent;
+      background: transparent;
+      color: var(--muted);
+      cursor: pointer;
+      font: inherit;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .help-tab[aria-selected="true"] {
+      border-bottom-color: var(--blue);
+      color: var(--navy);
+    }
+
+    .help-tab:focus-visible {
+      outline: 2px solid var(--blue);
+      outline-offset: 3px;
+    }
+
+    .tab-panel {
+      padding-top: 22px;
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 11px;
+    }
+
+    .faq-item {
+      padding: 18px 20px;
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      background: white;
+      box-shadow: 0 5px 16px #10264b08;
+    }
+
+    .faq-item h2 {
+      color: var(--navy);
+      font-size: 16px;
+      line-height: 1.45;
+    }
+
+    .faq-item p {
+      margin-top: 7px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .faq-item a,
+    .contact-card a {
+      color: var(--blue);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .contact-card {
+      min-height: 150px;
+      padding: 21px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: white;
+      box-shadow: 0 5px 16px #10264b08;
+    }
+
+    .contact-card h2 {
+      color: var(--navy);
+      font-size: 18px;
+    }
+
+    .contact-card p {
+      margin-top: 9px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .contact-card .contact-value {
+      margin-top: 12px;
+    }
+
+    @media (max-width: 600px) {
+      .navbar {
+        padding: 14px 18px;
+      }
+
+      main {
+        padding: 30px 18px 42px;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 11px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar" aria-label="Page navigation">
+      <a class="logo" href="dashboad.html">Loan<span>Atlas</span></a>
+      <a class="back-link" href="dashboad.html">← Back to dashboard</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div class="eyebrow">HELP CENTRE</div>
+      <h1>How can we help?</h1>
+      <p>Find answers to common questions about LoanAtlas or contact our support team.</p>
+    </section>
+
+    <div class="help-tabs" role="tablist" aria-label="Help topics">
+      <button class="help-tab" id="faq-tab" type="button" role="tab" aria-selected="true" aria-controls="faq-panel" tabindex="0">FAQs</button>
+      <button class="help-tab" id="contact-tab" type="button" role="tab" aria-selected="false" aria-controls="contact-panel" tabindex="-1">Contact Us</button>
+    </div>
+
+    <section class="tab-panel" id="faq-panel" role="tabpanel" aria-labelledby="faq-tab" tabindex="0">
+      <div class="faq-list">
+        <article class="faq-item">
+          <h2>1. What is LoanAtlas?</h2>
+          <p>LoanAtlas is an information directory that helps visitors discover financial providers and explore loan categories.</p>
+        </article>
+        <article class="faq-item">
+          <h2>2. Does LoanAtlas provide loans?</h2>
+          <p>No. LoanAtlas is not a lender, does not issue credit and does not approve or process loan applications.</p>
+        </article>
+        <article class="faq-item">
+          <h2>3. How do I apply for a loan?</h2>
+          <p>Choose a provider and follow its official website link. Applications must be completed directly with that provider.</p>
+        </article>
+        <article class="faq-item">
+          <h2>4. Can LoanAtlas tell me whether my application will be approved?</h2>
+          <p>No. Only the provider can assess your circumstances and decide whether to approve an application.</p>
+        </article>
+        <article class="faq-item">
+          <h2>5. How do I find a loan category?</h2>
+          <p>Return to the <a href="dashboad.html">dashboard</a> and choose a category such as personal, business, student, home, vehicle or short-term loans.</p>
+        </article>
+        <article class="faq-item">
+          <h2>6. Do I need to register to browse LoanAtlas?</h2>
+          <p>No account or registration is required to browse the current directory.</p>
+        </article>
+        <article class="faq-item">
+          <h2>7. Which countries are covered?</h2>
+          <p>Country and provider coverage can vary. Check the directory pages for the locations and providers currently listed.</p>
+        </article>
+        <article class="faq-item">
+          <h2>8. Are the providers listed on LoanAtlas verified?</h2>
+          <p>Listings are provided as a starting point for research, not a guarantee. Confirm the provider's identity, registration and website independently before sharing information or applying.</p>
+        </article>
+        <article class="faq-item">
+          <h2>9. Does a listing mean LoanAtlas recommends a provider?</h2>
+          <p>No. A listing is not an endorsement, recommendation or guarantee that a product is suitable for you.</p>
+        </article>
+        <article class="faq-item">
+          <h2>10. Where can I find interest rates and fees?</h2>
+          <p>Check the provider's official website or contact it directly. Rates, fees and terms can change and depend on the provider's assessment.</p>
+        </article>
+        <article class="faq-item">
+          <h2>11. Who decides whether I am eligible?</h2>
+          <p>Each provider sets its own eligibility requirements and makes its own assessment. Contact the provider about your circumstances.</p>
+        </article>
+        <article class="faq-item">
+          <h2>12. Does LoanAtlas check my credit score?</h2>
+          <p>No. LoanAtlas does not conduct credit checks. A provider may assess your credit information as part of its application process.</p>
+        </article>
+        <article class="faq-item">
+          <h2>13. Where can I compare short-term loan providers?</h2>
+          <p>Visit the <a href="short.html">Short-Term Loans</a> directory, then review each provider's repayment terms and total costs directly.</p>
+        </article>
+        <article class="faq-item">
+          <h2>14. Where can students find commercial and government funding?</h2>
+          <p>The <a href="student.html">Student Loans and Funding</a> page has underlined tabs for commercial student loans and government funding information.</p>
+        </article>
+        <article class="faq-item">
+          <h2>15. What is the difference between home lenders and bond originators?</h2>
+          <p>Lenders provide home finance. Bond originators help submit applications to participating lenders; they are not themselves the lender.</p>
+        </article>
+        <article class="faq-item">
+          <h2>16. Can I apply for a vehicle loan through LoanAtlas?</h2>
+          <p>No. The <a href="Vehicle.html">vehicle finance directory</a> links to providers; any application is handled by the provider or its participating dealer.</p>
+        </article>
+        <article class="faq-item">
+          <h2>17. Can I get personal financial advice from LoanAtlas?</h2>
+          <p>No. The directory is general information, not personal financial or legal advice. Consider speaking with a qualified professional if you need advice.</p>
+        </article>
+        <article class="faq-item">
+          <h2>18. Does LoanAtlas charge an application fee?</h2>
+          <p>LoanAtlas does not accept or process loan applications. Ask the provider directly about any fees or charges connected with its products.</p>
+        </article>
+        <article class="faq-item">
+          <h2>19. Should I send LoanAtlas my banking or identity details?</h2>
+          <p>No. Do not send sensitive information to LoanAtlas. Share information only through a provider's verified official website and review its privacy policy first.</p>
+        </article>
+        <article class="faq-item">
+          <h2>20. How do I report incorrect information or ask for help?</h2>
+          <p>Email <a id="faqSupportEmail" href="mailto:support@loanatlas.com">support@loanatlas.com</a><span id="faqSupportEmailFallback" hidden>the support email listed in the Contact Us tab</span> with the page or listing details. For an application or loan agreement, contact the provider directly.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="tab-panel" id="contact-panel" role="tabpanel" aria-labelledby="contact-tab" tabindex="0" hidden>
+      <div class="contact-grid">
+        <article class="contact-card">
+          <h2>Email</h2>
+          <p>Send a question to LoanAtlas support.</p>
+          <p class="contact-value"><a id="contactEmail" href="mailto:support@loanatlas.com">support@loanatlas.com</a><span id="contactEmailFallback" hidden>Add the support email in CONTACT_DETAILS.email in this file.</span></p>
+        </article>
+        <article class="contact-card">
+          <h2>Call Center</h2>
+          <p class="contact-value"><a id="callCenterLink" hidden></a><span id="callCenterFallback">Add the phone number in CONTACT_DETAILS.phone in this file.</span></p>
+        </article>
+        <article class="contact-card">
+          <h2>WhatsApp</h2>
+          <p class="contact-value"><a id="whatsAppLink" target="_blank" rel="noopener noreferrer" hidden></a><span id="whatsAppFallback">Add the official link in CONTACT_DETAILS.whatsappUrl in this file.</span></p>
+        </article>
+        <article class="contact-card">
+          <h2>Facebook</h2>
+          <p class="contact-value"><a id="facebookLink" target="_blank" rel="noopener noreferrer" hidden></a><span id="facebookFallback">Add the page URL in CONTACT_DETAILS.facebookUrl in this file.</span></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const CONTACT_DETAILS = {
+      email: "LoanAtlass@officialss.gmal",
+      phone: "0705858058", // Call-center number.
+      whatsappUrl: "https://wa.me/27705858058?s=t",
+      facebookUrl: "" // Add the full official page URL, including https://.
+    };
+
+    function setEmailLink(linkId, fallbackId) {
+      const link = document.getElementById(linkId);
+      const fallback = document.getElementById(fallbackId);
+      const email = CONTACT_DETAILS.email.trim();
+
+      if (email) {
+        link.href = `mailto:${email}`;
+        link.textContent = email;
+        link.hidden = false;
+        fallback.hidden = true;
+      } else {
+        link.hidden = true;
+        fallback.hidden = false;
+      }
+    }
+
+    setEmailLink("faqSupportEmail", "faqSupportEmailFallback");
+    setEmailLink("contactEmail", "contactEmailFallback");
+
+    const phone = CONTACT_DETAILS.phone.trim();
+    const phoneDigits = phone.replace(/\D/g, "");
+
+    if (phoneDigits) {
+      const phoneHref = phone.startsWith("+") ? `+${phoneDigits}` : phoneDigits;
+      const callCenterLink = document.getElementById("callCenterLink");
+
+      callCenterLink.href = `tel:${phoneHref}`;
+      callCenterLink.textContent = phone;
+      callCenterLink.hidden = false;
+      document.getElementById("callCenterFallback").hidden = true;
+    }
+
+    const whatsAppUrl = CONTACT_DETAILS.whatsappUrl.trim();
+    if (whatsAppUrl) {
+      try {
+        const parsedWhatsAppUrl = new URL(whatsAppUrl);
+        if (parsedWhatsAppUrl.protocol === "https:") {
+          const whatsAppLink = document.getElementById("whatsAppLink");
+          whatsAppLink.href = parsedWhatsAppUrl.href;
+          whatsAppLink.textContent = "Message us on WhatsApp";
+          whatsAppLink.hidden = false;
+          document.getElementById("whatsAppFallback").hidden = true;
+        }
+      } catch (error) {
+        console.error("LoanAtlas WhatsApp URL in CONTACT_DETAILS is invalid.", error);
+      }
+    }
+
+    const facebookUrl = CONTACT_DETAILS.facebookUrl.trim();
+    if (facebookUrl) {
+      try {
+        const parsedFacebookUrl = new URL(facebookUrl);
+        if (parsedFacebookUrl.protocol === "https:" || parsedFacebookUrl.protocol === "http:") {
+          const facebookLink = document.getElementById("facebookLink");
+          facebookLink.href = parsedFacebookUrl.href;
+          facebookLink.textContent = facebookUrl;
+          facebookLink.hidden = false;
+          document.getElementById("facebookFallback").hidden = true;
+        }
+      } catch (error) {
+        console.error("LoanAtlas Facebook URL in CONTACT_DETAILS is invalid.", error);
+      }
+    }
+
+    const helpTabs = Array.from(document.querySelectorAll('[role="tab"]'));
+    const helpPanels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
+
+    function activateHelpTab(tab, moveFocus) {
+      helpTabs.forEach((item) => {
+        const selected = item === tab;
+        item.setAttribute('aria-selected', String(selected));
+        item.tabIndex = selected ? 0 : -1;
+      });
+
+      helpPanels.forEach((panel) => {
+        panel.hidden = panel.id !== tab.getAttribute('aria-controls');
+      });
+
+      if (moveFocus) {
+        tab.focus();
+      }
+    }
+
+    helpTabs.forEach((tab, index) => {
+      tab.addEventListener('click', () => activateHelpTab(tab, false));
+      tab.addEventListener('keydown', (event) => {
+        let nextIndex;
+        if (event.key === 'ArrowRight') {
+          nextIndex = (index + 1) % helpTabs.length;
+        } else if (event.key === 'ArrowLeft') {
+          nextIndex = (index - 1 + helpTabs.length) % helpTabs.length;
+        } else if (event.key === 'Home') {
+          nextIndex = 0;
+        } else if (event.key === 'End') {
+          nextIndex = helpTabs.length - 1;
+        } else {
+          return;
+        }
+
+        event.preventDefault();
+        activateHelpTab(helpTabs[nextIndex], true);
+      });
+    });
+  </script>
+</body>
+</html>

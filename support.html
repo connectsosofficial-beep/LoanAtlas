@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10264b">
+  <title>Support LoanAtlas</title>
+  <style>
+    :root {
+      --navy: #10264b;
+      --blue: #1769d2;
+      --bg: #f5f7fb;
+      --text: #17243a;
+      --muted: #748096;
+      --border: #e7ebf2;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      border-bottom: 1px solid var(--border);
+      background: white;
+    }
+
+    .navbar {
+      max-width: 1000px;
+      margin: auto;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .logo {
+      color: var(--navy);
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -1px;
+      text-decoration: none;
+    }
+
+    .logo span {
+      color: #e5a900;
+    }
+
+    .back-link {
+      color: var(--blue);
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .back-link:hover,
+    .support-card a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: auto;
+      padding: 44px 24px 60px;
+    }
+
+    .hero {
+      margin-bottom: 25px;
+      padding: 30px;
+      border: 1px solid #d9e7fa;
+      border-radius: 15px;
+      background: linear-gradient(135deg, #fff 0%, #eaf2ff 100%);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 13px;
+      padding: 7px 12px;
+      border: 1px solid #d9e7fa;
+      border-radius: 30px;
+      background: white;
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .5px;
+    }
+
+    h1 {
+      color: var(--navy);
+      font-size: clamp(30px, 4vw, 42px);
+      letter-spacing: -1px;
+    }
+
+    .hero h2 {
+      margin-top: 8px;
+      color: var(--blue);
+      font-size: clamp(18px, 2.5vw, 23px);
+      line-height: 1.4;
+    }
+
+    .hero p,
+    .support-card p {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .hero p {
+      margin-top: 12px;
+      max-width: 760px;
+    }
+
+    .support-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .support-card {
+      padding: 22px;
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      background: white;
+      box-shadow: 0 5px 16px #10264b08;
+    }
+
+    .support-card h2 {
+      margin-bottom: 8px;
+      color: var(--navy);
+      font-size: 19px;
+    }
+
+    .support-card a {
+      color: var(--blue);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .closing {
+      margin-top: 14px;
+      padding: 23px;
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      background: white;
+      text-align: center;
+    }
+
+    .closing h2 {
+      color: var(--navy);
+      font-size: 21px;
+    }
+
+    .closing p {
+      margin-top: 9px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    .tagline {
+      color: var(--blue) !important;
+      font-weight: 700;
+    }
+
+    @media (max-width: 600px) {
+      .navbar {
+        padding: 14px 18px;
+      }
+
+      main {
+        padding: 30px 18px 42px;
+      }
+
+      .hero {
+        padding: 22px 19px;
+      }
+
+      .support-grid {
+        grid-template-columns: 1fr;
+        gap: 11px;
+      }
+
+      .support-card {
+        padding: 19px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar" aria-label="Page navigation">
+      <a class="logo" href="dashboad.html">Loan<span>Atlas</span></a>
+      <a class="back-link" href="dashboad.html">← Back to dashboard</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">SUPPORT LOANATLAS</div>
+      <h1>Support LoanAtlas</h1>
+      <h2>Help Us Make Financial Discovery Easier</h2>
+      <p>LoanAtlas is growing, and your support can help us reach more people around the world.</p>
+      <p>Our goal is to make discovering loan providers easier by bringing financial institutions and lending information together in one accessible platform.</p>
+      <p>Whether you're an individual, business, financial institution or organisation, there are different ways you can support our journey.</p>
+    </section>
+
+    <section aria-labelledby="support-heading">
+      <h2 id="support-heading" style="margin-bottom:14px;color:var(--navy);font-size:23px">How You Can Support Us</h2>
+      <div class="support-grid">
+        <article class="support-card">
+          <h2>Share LoanAtlas</h2>
+          <p>Help more people discover LoanAtlas by sharing our website with friends, family and your community.</p>
+        </article>
+        <article class="support-card">
+          <h2>Suggest a Provider</h2>
+          <p>Know a legitimate financial institution that should be listed? <a href="mailto:LoanAtlass@officialss.gmal">Let us know</a> so we can review it for possible inclusion.</p>
+        </article>
+        <article class="support-card">
+          <h2>Report Information</h2>
+          <p>Found outdated information or an incorrect listing? Help us improve by <a href="mailto:LoanAtlass@officialss.gmal">reporting it</a>.</p>
+        </article>
+        <article class="support-card">
+          <h2>Partner With Us</h2>
+          <p>We welcome enquiries from financial institutions, organisations and businesses interested in working with LoanAtlas.</p>
+        </article>
+        <article class="support-card">
+          <h2>Advertise With Us</h2>
+          <p>Interested in reaching people exploring financial services? <a href="mailto:LoanAtlass@officialss.gmal">Contact us</a> to discuss advertising opportunities.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="closing">
+      <h2>Every Contribution Matters</h2>
+      <p>LoanAtlas is built around making financial information easier to discover. Your involvement helps us improve the platform and expand its reach.</p>
+      <p>Thank you for supporting LoanAtlas.</p>
+      <p class="tagline">Discover. Compare. Connect.</p>
+    </section>
+  </main>
+</body>
+</html>
